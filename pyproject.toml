@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mind-recsys"
+version = "0.1.0"
+description = "Two-stage news recommendation system with ANN retrieval and neural re-ranking"
+requires-python = ">=3.11"
+dependencies = [
+  "faiss-cpu==1.10.0",
+  "fastapi>=0.115",
+  "numpy>=2.0,<2.3",
+  "pydantic>=2.9",
+  "PyYAML>=6.0",
+  "scikit-learn>=1.5",
+  "torch>=2.6",
+  "uvicorn>=0.34",
+]
+
+[project.optional-dependencies]
+dev = ["httpx>=0.28", "pytest>=8.3"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

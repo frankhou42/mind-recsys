@@ -1,0 +1,36 @@
+{
+  "requests": 1000,
+  "concurrency": 1,
+  "cache_state": "50-request warmup, mixed hit and miss histories",
+  "candidate_count": 100,
+  "end_to_end": {
+    "p50_ms": 0.9314169999999999,
+    "p95_ms": 1.1711582999999999,
+    "p99_ms": 1.29872416,
+    "mean_ms": 0.955288975
+  },
+  "stages": {
+    "user_encoding": {
+      "p50_ms": 0.06556300000000001,
+      "p95_ms": 0.09587915,
+      "p99_ms": 0.12071383999999999,
+      "mean_ms": 0.060875843000000006
+    },
+    "ann_retrieval": {
+      "p50_ms": 0.302167,
+      "p95_ms": 0.3858958,
+      "p99_ms": 0.44989459,
+      "mean_ms": 0.30979342600000004
+    },
+    "reranking": {
+      "p50_ms": 0.5471045,
+      "p95_ms": 0.7006409999999998,
+      "p99_ms": 0.8036034200000001,
+      "mean_ms": 0.565890939
+    }
+  },
+  "throughput_qps": 1038.4402005405748,
+  "hardware": "macOS-26.5.2-arm64-arm-64bit",
+  "processor": "arm",
+  "python": "3.11.0"
+}

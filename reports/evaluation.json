@@ -1,0 +1,76 @@
+{
+  "data": {
+    "dataset": "MIND-small",
+    "source": "reczoo/MIND_small_x1 Hugging Face mirror",
+    "catalog_items": 65238,
+    "train_impressions": 40000,
+    "dev_impressions": 5000,
+    "retrieval_training_pairs": 58684,
+    "ranker_training_examples": 29716,
+    "ranker_refresh_impressions": 2000,
+    "ranker_calibration_impressions": 500,
+    "final_test_impressions": 2500
+  },
+  "model": {
+    "embedding_dimension": 128,
+    "seed": 42
+  },
+  "training": {
+    "retrieval_loss": [
+      5.380710799797722,
+      5.267447287103404
+    ],
+    "ranker_loss": [
+      1.545077873488604,
+      1.477674340797683,
+      1.456840795985723,
+      1.4485738519894875,
+      1.4445689936815682
+    ]
+  },
+  "retrieval": {
+    "recall@50": 0.00548488578853782,
+    "recall@100": 0.01066201614006292,
+    "popularity_baseline": {
+      "recall@50": 0.0011284366023799754,
+      "recall@100": 0.0011284366023799754
+    },
+    "evaluated_impressions": 2437
+  },
+  "ann": {
+    "recall_at_50_vs_exact": 0.9949199999999999,
+    "queries": 1000,
+    "mean_query_ms": 0.01932754198787734,
+    "qps_single_batch": 51739.636660845026
+  },
+  "ranking": {
+    "two_tower_ndcg@5": 0.32083007792513707,
+    "two_tower_ndcg@10": 0.38195904393825425,
+    "ranker_ndcg@5": 0.360957323238522,
+    "ranker_ndcg@10": 0.4205781810006092,
+    "ranker_mrr": 0.3786000813294134,
+    "ranker_auc": 0.6911640213968087,
+    "evaluated_impressions": 2437,
+    "ndcg@10_relative_lift": 0.10110805772306297,
+    "calibration_ndcg@10_by_weight": {
+      "-0.25": 0.32719319047315937,
+      "-0.1": 0.3514570353032673,
+      "-0.05": 0.3540164587857503,
+      "-0.02": 0.36453395437076797,
+      "0.0": 0.36936665134293867,
+      "0.02": 0.37196383799047805,
+      "0.05": 0.3756019838636447,
+      "0.1": 0.3788840592087967,
+      "0.25": 0.39418109659062883,
+      "0.5": 0.40850862348032174,
+      "1.0": 0.40703564567939077
+    }
+  },
+  "environment": {
+    "platform": "macOS-26.5.2-arm64-arm-64bit",
+    "processor": "arm",
+    "python": "3.11.0",
+    "torch": "2.13.0",
+    "device": "cpu"
+  }
+}

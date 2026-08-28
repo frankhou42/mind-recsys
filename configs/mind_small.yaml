@@ -1,0 +1,23 @@
+seed: 42
+embedding_dim: 128
+max_title_tokens: 20
+max_history: 20
+min_token_frequency: 2
+max_vocab_size: 50000
+retrieval_train_pairs: 80000
+train_impressions_limit: 40000
+retrieval_epochs: 2
+retrieval_batch_size: 256
+retrieval_learning_rate: 0.001
+ranker_train_impressions: 2000
+ranker_max_candidates: 20
+ranker_epochs: 5
+ranker_batch_size: 512
+ranker_learning_rate: 0.0005
+ranker_calibration_impressions: 500
+evaluation_impressions: 5000
+retrieval_k: [50, 100]
+hnsw_m: 32
+hnsw_ef_construction: 80
+hnsw_ef_search: 64
+benchmark_requests: 1000
